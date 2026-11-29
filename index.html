@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coffee Cartel | Mobile Coffee &amp; Matcha in Reno, NV</title>
+  <meta name="description" content="Coffee Cartel is Reno's mobile coffee trailer — handcrafted espresso, matcha and signature drinks. Find the trailer, see the menu, or book us for your event." />
+  <meta property="og:title" content="Coffee Cartel | Mobile Coffee in Reno, NV" />
+  <meta property="og:description" content="Coffee. Matcha. And more. Reno's mobile coffee trailer." />
+  <meta property="og:image" content="assets/cups-trio.jpg" />
+  <meta name="theme-color" content="#0d0b09" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:ital,wght@0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__brand">
+      <img src="assets/logo.png" alt="Coffee Cartel logo" width="44" height="44" />
+      <span>Coffee Cartel</span>
+    </a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#menu">The Menu</a>
+      <a href="#interrogation">Find Your Drink</a>
+      <a href="#operation">The Operation</a>
+      <a href="#family">Join the Family</a>
+      <a href="#book" class="btn btn--small">Book the Trailer</a>
+    </nav>
+    <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero__bg" style="background-image:url('assets/trailer.jpg')"></div>
+    <div class="hero__shade"></div>
+    <div class="hero__content">
+      <p class="eyebrow reveal">Mobile Coffee · Reno, Nevada · Est. 2026</p>
+      <div class="hero__logo reveal">
+        <div class="steam" aria-hidden="true"><i></i><i></i><i></i></div>
+        <img src="assets/logo.png" alt="Coffee Cartel — Est. 2026" />
+      </div>
+      <h1 class="hero__title reveal">
+        <span class="hero__line">Word on the street?</span>
+        <span class="hero__big">The good stuff's <em>here.</em></span>
+      </h1>
+      <p class="hero__sub reveal">Handcrafted espresso, ceremonial-grade matcha and signature drinks — served out of a black-and-gold trailer near you. No questions asked.</p>
+      <div class="hero__cta reveal">
+        <a href="#menu" class="btn">See the Menu</a>
+        <a href="https://www.instagram.com/coffeecartelnv/" target="_blank" rel="noopener" class="btn btn--ghost">Find Today's Spot</a>
+      </div>
+    </div>
+    <a href="#ticker" class="hero__scroll" aria-label="Scroll down">↓</a>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker" id="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <span>Coffee</span><b>✦</b><span>Matcha</span><b>✦</b><span>And More</span><b>✦</b><span>Reno, NV</span><b>✦</b><span>Mobile Coffee</span><b>✦</b>
+      <span>Coffee</span><b>✦</b><span>Matcha</span><b>✦</b><span>And More</span><b>✦</b><span>Reno, NV</span><b>✦</b><span>Mobile Coffee</span><b>✦</b>
+    </div>
+  </div>
+
+  <!-- WANTED / FEATURED -->
+  <section class="section wanted-wrap">
+    <div class="wanted reveal">
+      <div class="wanted__poster">
+        <p class="wanted__head">Wanted</p>
+        <p class="wanted__sub">Dead or Iced</p>
+        <div class="wanted__photo"><img src="assets/strawberry-matcha.jpg" alt="Strawberry matcha latte in a Coffee Cartel cup" loading="lazy" /></div>
+        <p class="wanted__name">The Strawberry Heist</p>
+        <p class="wanted__reward">Reward: Your new favorite drink</p>
+      </div>
+      <div class="wanted__copy">
+        <p class="eyebrow">Drink of the Month</p>
+        <h2 class="title">Last seen <em>stealing hearts</em> all over Reno.</h2>
+        <p>Velvety ceremonial matcha layered over sweet strawberry purée and your choice of milk. Bright, creamy, and dangerously easy to drink. Consider yourself warned.</p>
+        <ul class="ticks">
+          <li>Ceremonial-grade matcha</li>
+          <li>House strawberry purée</li>
+          <li>Best enjoyed iced — on sight</li>
+        </ul>
+        <a href="#menu" class="btn">See the Full Lineup</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="section menu" id="menu">
+    <div class="section__head reveal">
+      <p class="eyebrow">The Books</p>
+      <h2 class="title">The <em>Menu</em></h2>
+      <p class="lead">Every drink made to order. Pick your poison — hot or iced.</p>
+    </div>
+
+    <div class="menu__controls reveal">
+      <div class="tabs" id="menuTabs" role="tablist"></div>
+      <div class="temp-filter" id="tempFilter">
+        <button class="chip is-active" data-temp="all">All</button>
+        <button class="chip" data-temp="hot">☕ Hot</button>
+        <button class="chip" data-temp="iced">🧊 Iced</button>
+      </div>
+    </div>
+
+    <div class="menu__grid" id="menuGrid" aria-live="polite"></div>
+
+    <div class="addons reveal">
+      <h3>Accessories to the Crime <span>(add-ons)</span></h3>
+      <ul id="addonList"></ul>
+    </div>
+    <p class="menu__note">Menu and prices may change by location. Ask at the trailer about today's specials.</p>
+  </section>
+
+  <!-- GALLERY STRIP -->
+  <section class="gallery" aria-label="Photo gallery">
+    <figure class="reveal"><img src="assets/cups-trio.jpg" alt="Three Coffee Cartel drinks — iced caramel latte, iced latte and hot coffee" loading="lazy" /></figure>
+    <figure class="reveal"><img src="assets/banana-mocha.jpg" alt="Iced banana mocha with chocolate drizzle" loading="lazy" /></figure>
+    <figure class="reveal"><img src="assets/strawberry-matcha.jpg" alt="Iced strawberry matcha" loading="lazy" /></figure>
+    <figure class="reveal"><img src="assets/trailer.jpg" alt="The Coffee Cartel trailer at dusk" loading="lazy" /></figure>
+  </section>
+
+  <!-- INTERROGATION QUIZ -->
+  <section class="section interrogation" id="interrogation">
+    <div class="interrogation__lamp" aria-hidden="true"></div>
+    <div class="section__head reveal">
+      <p class="eyebrow">The Interrogation</p>
+      <h2 class="title">Can't decide? <em>We'll make you talk.</em></h2>
+      <p class="lead">Three questions. One drink with your name on it.</p>
+    </div>
+    <div class="quiz reveal" id="quiz">
+      <div class="quiz__progress"><span id="quizBar"></span></div>
+      <div class="quiz__body" id="quizBody"></div>
+    </div>
+  </section>
+
+  <!-- THE OPERATION / ABOUT -->
+  <section class="section operation" id="operation">
+    <div class="operation__img reveal">
+      <img src="assets/trailer.jpg" alt="Coffee Cartel trailer hitched to an orange pickup truck" loading="lazy" />
+      <span class="stamp">Classified</span>
+    </div>
+    <div class="operation__copy reveal">
+      <p class="eyebrow">The Operation</p>
+      <h2 class="title">A small crew with a <em>serious</em> coffee habit.</h2>
+      <p>Coffee Cartel rolled into Reno in 2026 with one mission: put a truly great cup in your hands, wherever you are. Our mobile trailer pulls up to neighborhoods, events and pop-ups across Northern Nevada, pulling fresh espresso shots and whisking matcha to order.</p>
+      <p>We keep it simple — quality beans, real ingredients, and drinks that look as good as they taste. The hat and the trench coat are just for style. The coffee is the real deal.</p>
+      <div class="stats">
+        <div><strong data-count="100">0</strong><span>% made to order</span></div>
+        <div><strong>Hot</strong><span>&amp; iced, all day</span></div>
+        <div><strong>775</strong><span>Reno · Sparks · NNV</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section steps">
+    <div class="section__head reveal">
+      <p class="eyebrow">How to Make Contact</p>
+      <h2 class="title">Finding us is <em>easy.</em></h2>
+    </div>
+    <div class="steps__grid">
+      <article class="step reveal">
+        <span class="step__n">01</span>
+        <h3>Check the Wire</h3>
+        <p>We post our location and hours daily on Instagram. Follow <a href="https://www.instagram.com/coffeecartelnv/" target="_blank" rel="noopener">@coffeecartelnv</a> so you never miss a drop.</p>
+      </article>
+      <article class="step reveal">
+        <span class="step__n">02</span>
+        <h3>Pull Up</h3>
+        <p>Look for the black-and-gold trailer. Can't miss the man in the hat.</p>
+      </article>
+      <article class="step reveal">
+        <span class="step__n">03</span>
+        <h3>Place Your Order</h3>
+        <p>Tell us the job — hot, iced, extra shot, oat milk. We'll handle the rest.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- JOIN THE FAMILY / ALIAS -->
+  <section class="section family" id="family">
+    <div class="family__inner reveal">
+      <div>
+        <p class="eyebrow">Join the Family</p>
+        <h2 class="title">Every regular needs an <em>alias.</em></h2>
+        <p>Type your name and get your official Cartel codename. Show it at the trailer — the family takes care of its own.</p>
+        <form class="alias-form" id="aliasForm">
+          <input type="text" id="aliasName" placeholder="Your first name" maxlength="20" required aria-label="Your first name" />
+          <button class="btn" type="submit">Get My Alias</button>
+        </form>
+      </div>
+      <div class="card-id" id="aliasCard" aria-live="polite">
+        <div class="card-id__top">
+          <img src="assets/logo.png" alt="" />
+          <div>
+            <p>Coffee Cartel</p>
+            <small>Member of the Family</small>
+          </div>
+        </div>
+        <p class="card-id__label">Known as</p>
+        <p class="card-id__alias" id="aliasOut">"The Unknown"</p>
+        <div class="card-id__row">
+          <div><small>Drink of choice</small><span id="aliasDrink">Classified</span></div>
+          <div><small>Member since</small><span id="aliasYear">2026</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOK THE TRAILER -->
+  <section class="section book" id="book">
+    <div class="book__copy reveal">
+      <p class="eyebrow">Private Jobs</p>
+      <h2 class="title">Book the trailer for your <em>event.</em></h2>
+      <p>Weddings, office mornings, school events, birthdays, grand openings, car meets — we bring the whole operation to you. Your guests get handcrafted drinks; you get the credit.</p>
+      <ul class="ticks">
+        <li>Fully self-contained mobile trailer</li>
+        <li>Espresso, matcha &amp; non-coffee options</li>
+        <li>Custom drink names for your event</li>
+      </ul>
+    </div>
+    <form class="book__form reveal" id="bookForm">
+      <div class="row">
+        <label>Name<input name="name" required /></label>
+        <label>Phone<input name="phone" type="tel" required /></label>
+      </div>
+      <div class="row">
+        <label>Email<input name="email" type="email" required /></label>
+        <label>Event date<input name="date" type="date" /></label>
+      </div>
+      <div class="row">
+        <label>Event type
+          <select name="type">
+            <option>Wedding</option><option>Corporate / Office</option><option>Birthday / Party</option>
+            <option>School / Community</option><option>Pop-up / Grand Opening</option><option>Other</option>
+          </select>
+        </label>
+        <label>Guest count<input name="guests" type="number" min="1" placeholder="e.g. 75" /></label>
+      </div>
+      <label>Location &amp; details<textarea name="details" rows="4" placeholder="Where, what time, anything we should know…"></textarea></label>
+      <button class="btn btn--full" type="submit">Send the Request</button>
+      <p class="form-note" id="bookNote">We'll get back to you within 24–48 hours.</p>
+    </form>
+  </section>
+
+  <!-- INSTAGRAM CTA -->
+  <section class="ig reveal">
+    <img src="assets/logo.png" alt="" class="ig__logo" />
+    <h2>Keep tabs on us.</h2>
+    <p>Daily location drops, new drinks and secret-menu specials.</p>
+    <a href="https://www.instagram.com/coffeecartelnv/" target="_blank" rel="noopener" class="btn">Follow @coffeecartelnv</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__brand">
+      <img src="assets/logo.png" alt="Coffee Cartel" />
+      <p>Coffee · Matcha · And More<br />Mobile Coffee — Reno, Nevada</p>
+    </div>
+    <div class="footer__cols">
+      <div>
+        <h4>Explore</h4>
+        <a href="#menu">Menu</a><a href="#interrogation">Find Your Drink</a><a href="#operation">About</a><a href="#book">Events</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="https://www.instagram.com/coffeecartelnv/" target="_blank" rel="noopener">Instagram</a>
+        <a id="footerPhone" href="#book">Book an event</a>
+        <span>Reno · Sparks · Northern NV</span>
+      </div>
+    </div>
+    <p class="footer__legal">© <span id="year">2026</span> Coffee Cartel. All rights reserved. Website by <a href="https://www.nexoradigital.live" target="_blank" rel="noopener">Nexora Digital</a>.</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
